@@ -1,4 +1,4 @@
-1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1371--journal.pone.0329624/PLoSOne-2025-PMC12321144-10.1371--journal.pone.0329624-honey-bee-adhesion/screen with 1 workers (GPU) (deep)
-  HIT tier 1: /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1371--journal.pone.0329624/PLoSOne-2025-PMC12321144-10.1371--journal.pone.0329624-honey-bee-adhesion/s1_file.csv
+1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1371--journal.pone.0329624/PLOS-One-2025-PMC12321144-10.1371--journal.pone.0329624-honey-bee-adhesion/screen with 1 workers (GPU) (deep)
+  HIT tier 1: /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1371--journal.pone.0329624/PLOS-One-2025-PMC12321144-10.1371--journal.pone.0329624-honey-bee-adhesion/s1_file.csv
 [  181.5s] 1/1 tier 1=1
 done
